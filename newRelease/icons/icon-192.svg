@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#0a0a0f"/>
+  <rect x="8" y="8" width="176" height="176" rx="34" fill="none" stroke="#6366f1" stroke-width="3" opacity="0.3"/>
+  <!-- Barbell icon -->
+  <rect x="40" y="80" width="112" height="32" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="76" y="72" width="40" height="48" rx="3" fill="#6366f1"/>
+  <!-- Left plates -->
+  <rect x="28" y="60" width="20" height="72" rx="4" fill="#818cf8"/>
+  <rect x="52" y="68" width="14" height="56" rx="3" fill="#6366f1"/>
+  <!-- Right plates -->
+  <rect x="144" y="60" width="20" height="72" rx="4" fill="#818cf8"/>
+  <rect x="126" y="68" width="14" height="56" rx="3" fill="#6366f1"/>
+  <!-- IP text -->
+  <text x="96" y="155" text-anchor="middle" fill="#f0f0f5" font-family="system-ui, sans-serif" font-size="22" font-weight="700">IRONPULSE</text>
+</svg>

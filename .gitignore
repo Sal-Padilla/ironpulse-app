@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SQLite runtime databases (binary, regenerated at runtime)
+*.db
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+npm-debug.log*
+
+# Large test data files (regenerated at runtime)
+*.csv
+!config*.csv
+*.dat
+*.hdf5
+*.tdms
+
+# Secrets & credentials (extra patterns)
+*secret*
+client_secret*.json
+id_rsa
+id_ed25519
+
+# Anaconda
+*.conda
+*.tar.bz2
+
+# Temp files
+*.tmp
+*.bak
+*.orig
+nul
+temp/
+tmp/
